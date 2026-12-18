@@ -11,26 +11,26 @@
 > python -m src.lab09.cli_students add --fio "Петров Пётр" --birthdate 2007-03-15 --group БИВТ-26-6-2 --gpa 3.9
 Добавлен: Петров П. (БИВТ-26-6-2), 19 лет, GPA 3.90
 
-> python -m src.lab09.cli_students list
+> python3 -m src.lab09.cli_students list
 Иванов И. (БИВТ-26-6-1), 19 лет, GPA 4.30
 Смирнова А. (БИВТ-26-6-1), 18 лет, GPA 4.70
 Петров П. (БИВТ-26-6-2), 19 лет, GPA 3.90
 
-> python -m src.lab09.cli_students list --sort gpa
+> python3 -m src.lab09.cli_students list --sort gpa
 Петров П. (БИВТ-26-6-2), 19 лет, GPA 3.90
 Иванов И. (БИВТ-26-6-1), 19 лет, GPA 4.30
 Смирнова А. (БИВТ-26-6-1), 18 лет, GPA 4.70
 
-> python -m src.lab09.cli_students find --q ив
+> python3 -m src.lab09.cli_students find --q ив
 Иванов И. (БИВТ-26-6-1), 19 лет, GPA 4.30
 
-> python -m src.lab09.cli_students update --fio "Петров Пётр" --gpa 4.8
+> python3 -m src.lab09.cli_students update --fio "Петров Пётр" --gpa 4.8
 Запись обновлена
 
-> python -m src.lab09.cli_students remove --fio "Иванов Иван"
+> python3 -m src.lab09.cli_students remove --fio "Иванов Иван"
 Удалено: 1
 
-> python -m src.lab09.cli_students add --fio "Сидоров Сидор" --birthdate 2007-01-01 --group БИВТ-26-6-1 --gpa 7
+> python3 -m src.lab09.cli_students add --fio "Сидоров Сидор" --birthdate 2007-01-01 --group БИВТ-26-6-1 --gpa 7
 Ошибка: gpa: должен быть от 0 до 5, получено 7.0
 ```
 
@@ -40,8 +40,3 @@ fio,birthdate,group,gpa
 Смирнова Анна,2007-12-20,БИВТ-26-6-1,4.7
 Петров Пётр,2007-03-15,БИВТ-26-6-2,4.8
 ```
-
-## Скриншоты
-![Добавление и список](../../images/lab09/01.png)
-![Поиск, обновление, удаление](../../images/lab09/02.png)
-![Ошибка gpa](../../images/lab09/03.png)
