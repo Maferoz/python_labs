@@ -1,8 +1,8 @@
-fio= "Aaaa aAAAA aaaa aaaaa"
-new_fio = []
-fio = fio.strip()
-for i in fio.split():
-    new_fio.append(i.capitalize())
-name = new_fio[0] 
-    # Найдем инициаллы
-print(new_fio)
+# 8| python3 -m src.lab08.serialize
+# 9| python3 -m src.lab09.cli_students stats
+# 10| 
+'''
+python3 -m src.lab10.structures
+python3 -m src.lab10.linked_list
+python3 -m src.lab10.bench
+'''

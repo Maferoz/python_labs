@@ -1,15 +1,16 @@
 def bubble_sort(x):
-    arr = list(x)
-    n = len(arr)
-    for i in range(n - 1):
-        swapped = False
-        for j in range(n - 1 - i):
-            if arr[j] > arr[j + 1]:
-                arr[j], arr[j + 1] = arr[j + 1], arr[j]
-                swapped = True
-        if not swapped:
+    st = list(x)
+    n = len(st)
+    for i in range(n-1):
+        flag = False
+        for j in range(n-1-i):
+            if st[j] > st[j+1]:
+                st[j], st[j+1] = st[j+1], st[j]
+                flag = True
+        if flag == False:
             break
-    return arr
+    return st
+
 
 
 def insertion_sort(x):

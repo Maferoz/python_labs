@@ -1,0 +1,5 @@
+operation,n,list_seconds,other_structure,other_seconds,speedup_list_vs_other
+queue_pop_front,10000,0.008446,deque,0.000318,26.56
+insert_at_beginning,10000,0.009867,linked_list,0.000788,12.52
+queue_pop_front,100000,1.036718,deque,0.003041,340.86
+insert_at_beginning,100000,1.101710,linked_list,0.008983,122.65

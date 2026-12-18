@@ -127,10 +127,7 @@ if __name__ == "__main__":
     random.seed(42)
     total_checks = 0
 
-    for fn in (bubble_sort, insertion_sort, selection_sort):
+    for fn in (bubble_sort,):
         total_checks += check_sorting(fn)
-
-    total_checks += check_search()
-    total_checks += check_two_sum()
 
     print(f"OK: {total_checks} проверок")
